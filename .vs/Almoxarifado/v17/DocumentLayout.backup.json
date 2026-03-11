@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\services\\estoqueservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\services\\estoqueservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\interfaces\\iestoqueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\interfaces\\iestoqueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\controllers\\estoquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\controllers\\estoquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\repositories\\estoquememoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\repositories\\estoquememoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\interfaces\\iestoquerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\interfaces\\iestoquerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\dtos\\removerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\dtos\\removerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\dtos\\adicionardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\dtos\\adicionardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\entities\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\entities\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\almoxarifado.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\almoxarifado.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|c:\\users\\lia\\source\\repos\\almoxarifado\\almoxarifado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1D2EE8-C7F6-45EC-987E-4561B88A6782}|Almoxarifado\\Almoxarifado.csproj|solutionrelative:almoxarifado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstoqueServices.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Services\\EstoqueServices.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Services\\EstoqueServices.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Services\\EstoqueServices.cs",
+              "RelativeToolTip": "Almoxarifado\\Services\\EstoqueServices.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T23:05:38.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstoqueMemoriaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Repositories\\EstoqueMemoriaRepository.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Repositories\\EstoqueMemoriaRepository.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Repositories\\EstoqueMemoriaRepository.cs",
+              "RelativeToolTip": "Almoxarifado\\Repositories\\EstoqueMemoriaRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:15:27.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEstoqueService.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Interfaces\\IEstoqueService.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Interfaces\\IEstoqueService.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Interfaces\\IEstoqueService.cs",
+              "RelativeToolTip": "Almoxarifado\\Interfaces\\IEstoqueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:45:33.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstoqueController.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Controllers\\EstoqueController.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Controllers\\EstoqueController.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Controllers\\EstoqueController.cs",
+              "RelativeToolTip": "Almoxarifado\\Controllers\\EstoqueController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:18:53.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEstoqueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Interfaces\\IEstoqueRepository.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Interfaces\\IEstoqueRepository.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Interfaces\\IEstoqueRepository.cs",
+              "RelativeToolTip": "Almoxarifado\\Interfaces\\IEstoqueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:45:30.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RemoverDTO.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\DTOs\\RemoverDTO.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\DTOs\\RemoverDTO.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\DTOs\\RemoverDTO.cs",
+              "RelativeToolTip": "Almoxarifado\\DTOs\\RemoverDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:57:23.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdicionarDTO.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\DTOs\\AdicionarDTO.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\DTOs\\AdicionarDTO.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\DTOs\\AdicionarDTO.cs",
+              "RelativeToolTip": "Almoxarifado\\DTOs\\AdicionarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:00:44.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Estoque.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Entities\\Estoque.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Entities\\Estoque.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Entities\\Estoque.cs",
+              "RelativeToolTip": "Almoxarifado\\Entities\\Estoque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:40:28.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Almoxarifado.csproj",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Almoxarifado.csproj",
+              "RelativeDocumentMoniker": "Almoxarifado\\Almoxarifado.csproj",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Almoxarifado.csproj",
+              "RelativeToolTip": "Almoxarifado\\Almoxarifado.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T00:41:10.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Program.cs",
+              "RelativeDocumentMoniker": "Almoxarifado\\Program.cs",
+              "ToolTip": "C:\\Users\\LIA\\source\\repos\\Almoxarifado\\Almoxarifado\\Program.cs",
+              "RelativeToolTip": "Almoxarifado\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:02:05.543Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

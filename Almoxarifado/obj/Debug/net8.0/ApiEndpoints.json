@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "Almoxarifado.Controllers.EstoqueController",
+    "Method": "Post",
+    "RelativePath": "api/Estoque/Adicionar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "adicionarDTO",
+        "Type": "Almoxarifado.DTOs.AdicionarDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Almoxarifado.Controllers.EstoqueController",
+    "Method": "Filtrar",
+    "RelativePath": "api/Estoque/Filtrar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "descricao",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Almoxarifado.Controllers.EstoqueController",
+    "Method": "ListarTodos",
+    "RelativePath": "api/Estoque/ListarTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Almoxarifado.Controllers.EstoqueController",
+    "Method": "DeleteItem",
+    "RelativePath": "api/Estoque/Remover",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "removerDTO",
+        "Type": "Almoxarifado.DTOs.RemoverDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
